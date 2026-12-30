@@ -1,37 +1,37 @@
-name: 베타 문제 보고
-description: BRAVEDIT 베타에서 겪은 문제를 알려 주세요
+name: 베타 문제 보고 / Beta bug report
+description: BRAVEDIT 베타에서 겪은 문제를 알려 주세요 (Korean or English)
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: 이슈는 누구나 볼 수 있습니다. 영상, 프로젝트 파일, 충돌 기록(.dmp), 개인정보는 올리지 마세요.
+      value: 이슈는 누구나 볼 수 있습니다. 영상, 프로젝트 파일, 충돌 기록(.dmp), 개인정보는 올리지 마세요. / Issues are public. Do not upload videos, project files, crash reports (.dmp), or personal information.
   - type: textarea
     id: steps
     attributes:
-      label: 무엇을 하던 중이었나요?
-      description: 다시 일어나게 하는 순서를 적어 주세요.
+      label: 무엇을 하던 중이었나요? / What were you doing?
+      description: 다시 일어나게 하는 순서를 적어 주세요. / Steps to reproduce.
     validations:
       required: true
   - type: textarea
     id: result
     attributes:
-      label: 기대한 결과와 실제 결과
+      label: 기대한 결과와 실제 결과 / Expected and actual results
     validations:
       required: true
   - type: dropdown
     id: severity
     attributes:
-      label: 영향
+      label: 영향 / Impact
       options:
-        - 작업이나 파일을 잃었음
-        - 영상을 끝낼 수 없음
-        - 다른 방법으로 끝낼 수 있음
-        - 불편하거나 어색함
+        - 작업이나 파일을 잃었음 / Lost work or files
+        - 영상을 끝낼 수 없음 / Cannot finish the video
+        - 다른 방법으로 끝낼 수 있음 / There is a workaround
+        - 불편하거나 어색함 / Minor annoyance
     validations:
       required: true
   - type: textarea
     id: diagnostics
     attributes:
-      label: 문제 보고용 정보
-      description: 도움말 → 문제 보고용 정보에서 복사해 붙여 넣으세요. 올리기 전에 내용을 확인하세요.
+      label: 문제 보고용 정보 / Report information
+      description: 도움말 → 문제 보고용 정보에서 복사해 붙여 넣으세요. 올리기 전에 내용을 확인하세요. / Copy it from Help → Report Information and review it first.
       render: text
