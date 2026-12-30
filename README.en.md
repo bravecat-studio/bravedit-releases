@@ -1,6 +1,6 @@
 # BRAVEDIT
 
-[한국어](README.md)
+[한국어](README.md) · [Website](https://bravedit.bravecat.studio/en/)
 
 Your footage stays on your PC, AI does the repetitive cutting, and the final call is yours.
 

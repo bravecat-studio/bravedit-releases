@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRAVEDIT | 말을 지우면 영상이 잘리는 Windows 편집기</title>
+<meta name="description" content="토크, 인터뷰, 강의 영상을 전사문으로 편집하세요. 음성 인식과 AI가 내 PC에서 돌아가고 영상은 밖으로 나가지 않습니다. 무료 베타.">
+<link rel="canonical" href="https://bravedit.bravecat.studio/">
+<link rel="alternate" hreflang="ko" href="https://bravedit.bravecat.studio/">
+<link rel="alternate" hreflang="en" href="https://bravedit.bravecat.studio/en/">
+<link rel="alternate" hreflang="x-default" href="https://bravedit.bravecat.studio/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BRAVEDIT | 말을 지우면 영상이 잘리는 Windows 편집기">
+<meta property="og:description" content="토크, 인터뷰, 강의 영상을 전사문으로 편집하세요. 음성 인식과 AI가 내 PC에서 돌아가고 영상은 밖으로 나가지 않습니다. 무료 베타.">
+<meta property="og:url" content="https://bravedit.bravecat.studio/">
+<meta property="og:image" content="https://bravedit.bravecat.studio/img/ko-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1d21">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-256.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap">
+  <a class="brand" href="/"><img src="/img/icon.svg" alt="" width="36" height="36">BRAVEDIT</a>
+  <a class="opt" href="#privacy">개인정보</a>
+  <a class="opt" href="#download">필요 사양</a>
+  <a href="/en/" hreflang="en" lang="en">English</a>
+</header>
+<main id="main">
+<div class="hero wrap">
+  <h1><span class="w filler" data-s="0.5" data-gap="1.2" aria-hidden="true">음</span> <span class="w" data-s="0.7">말을</span> <span class="w" data-s="0.8">지우면</span><br><span class="w filler" data-s="0.4" data-gap="0.9" aria-hidden="true">그</span> <span class="w" data-s="0.8">영상이</span> <span class="w" data-s="1.1">잘립니다</span></h1>
+  <p class="lead">BRAVEDIT은 말이 중심인 영상을 위한 Windows용 편집기입니다. 음성을 글로 옮겨 주면, 필요 없는 말을 지우는 것으로 컷 편집이 끝납니다.</p>
+  <div class="get">
+    <a class="btn" href="https://github.com/bravecat-studio/bravedit-releases/releases/download/v0.4.0/BRAVEDIT-0.4.0-win64-setup.exe">Windows용 내려받기</a>
+    <p>0.4.0 베타, 무료. Windows 10 1809 이상 64비트</p>
+  </div>
+</div>
+<div class="strip" hidden>
+  <div class="wrap">
+    <div class="bar"><span>제목의 단어를 눌러 직접 잘라 보세요</span><output></output>
+      <button type="button" data-unit="초" data-trim="군더더기 자르기" data-restore="원래대로"></button></div>
+    <div class="track" aria-hidden="true"></div>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="head"><h2>글을 고치듯 편집합니다</h2><p>단어를 드래그해 잘라내면 영상과 음성, 모든 트랙이 함께 잘립니다. 원본 파일은 바뀌지 않고, 지운 말은 취소선으로 남아 언제든 되돌릴 수 있습니다.</p></div>
+  <figure class="shot"><img src="/img/ko-transcript.webp" width="2160" height="1290" alt="BRAVEDIT 화면. 오른쪽 전사문에서 “음”과 반복한 “둘째 날은”에 취소선이 그어져 있고, 아래 타임라인의 클립이 그만큼 나뉘어 있다."><figcaption>실제 앱 화면입니다. 출연자는 스튜디오 고양이 몽실이입니다.</figcaption></figure>
+</section>
+
+<section class="wrap">
+  <div class="head"><h2>AI가 찾고, 결정은 내가 합니다</h2><p>자를 만한 곳을 이유와 함께 보여 줍니다. 승인한 것만 잘리고, 한꺼번에 되돌릴 수 있습니다. 아래 예시에서는 32초가 21초가 됐습니다.</p></div>
+  <figure class="shot"><img src="/img/ko-rough.webp" width="2160" height="1290" loading="lazy" alt="BRAVEDIT의 AI 러프컷 화면. 타임라인에 잘라낼 구간 여섯 곳이 붉게 표시되어 있고, 오른쪽 목록에 종류와 근거가 나온다."><figcaption>붉은 구간이 승인된 컷입니다. 적용하기 전에 결과를 미리 재생해 볼 수 있습니다.</figcaption></figure>
+  <table class="found"><tbody><tr><th scope="row">무음과 긴 공백</th><td>말 앞뒤에 여유를 남기고 줄입니다</td></tr><tr><th scope="row">추임새</th><td>“음”, “어”, “그”처럼 습관처럼 붙는 말</td></tr><tr><th scope="row">반복한 말</th><td>같은 말을 다시 했다면 앞의 것을 제안합니다</td></tr></tbody></table>
+</section>
+
+<section class="wrap">
+  <div class="ask">
+    <div class="head" style="margin:0"><h2>하고 싶은 편집을 적으세요</h2><p>무엇이 어떻게 바뀌는지 먼저 설명하고, 승인하면 적용합니다. 한국어와 영어로 적을 수 있습니다.</p></div>
+    <div class="plan"><p class="q">첫 인사 전의 긴 공백을 줄여줘</p><p class="a">1번 문장 “안녕하세요 여러분” 앞의 공백 5.0초 중 4.7초를 모든 트랙에서 잘라냅니다.</p><p class="n">아직 적용하지 않았습니다. 승인하기 전에는 아무것도 바뀌지 않습니다.</p></div>
+  </div>
+  <div class="cols"><div class="col"><h3>자막</h3><p>전사문에서 바로 만들고, SRT와 VTT로 가져오거나 내보냅니다.</p></div><div class="col"><h3>쇼츠</h3><p>15~60초로 쓸 만한 구간을 추천하고, 얼굴 위치에 맞춰 9:16으로 만듭니다.</p></div><div class="col"><h3>내보내기</h3><p>워터마크 없는 H.264 MP4. 길이나 횟수 제한이 없습니다.</p></div></div>
+</section>
+
+<section class="wrap" id="privacy">
+  <div class="home">
+    <img src="/img/studio.webp" width="1280" height="720" loading="lazy" alt="책상 앞 마이크에 대고 말하는 흰 고양이 몽실이">
+    <div><h2>촬영본은 내 PC에 남습니다</h2><p>음성 인식도 AI 명령도 이 PC에서 처리합니다. 가입도 로그인도 없고, 사용 기록을 모으지 않습니다.</p><dl><div><dt>영상, 음성, 전사문</dt><dd>PC 밖으로 나가지 않음</dd></div><div><dt>AI 모델 내려받기</dt><dd>처음 한 번만 인터넷 사용</dd></div><div><dt>문제 보고</dt><dd>내용을 보고 직접 보낼 때만</dd></div></dl></div>
+  </div>
+</section>
+
+<div class="start" id="download">
+  <div class="wrap ask">
+    <div><h2>첫 영상을 만들어 보세요</h2><p style="margin-top:14px">처음 실행하면 시작 안내가 가져오기부터 내보내기까지 알려 줍니다.</p>
+      <div class="get"><a class="btn" href="https://github.com/bravecat-studio/bravedit-releases/releases/download/v0.4.0/BRAVEDIT-0.4.0-win64-setup.exe">Windows용 내려받기</a><p><a href="https://github.com/bravecat-studio/bravedit-releases/releases/download/v0.4.0/BRAVEDIT-0.4.0-win64-portable.zip">설치 없이 쓰는 포터블 ZIP</a></p></div>
+      <p class="note">아직 코드 서명이 없어 Windows SmartScreen 경고가 나올 수 있습니다. 받은 파일이 맞는지는 <a href="https://github.com/bravecat-studio/bravedit-releases/releases/tag/v0.4.0">릴리스 페이지</a>의 SHA-256으로 확인할 수 있습니다.</p></div>
+    <table class="spec"><thead><tr><th></th><th>최소</th><th>권장</th></tr></thead><tbody><tr><th scope="row">운영체제</th><td>Windows 10 1809</td><td>Windows 11</td></tr><tr><th scope="row">CPU</th><td>x64 4코어</td><td>6코어 이상</td></tr><tr><th scope="row">메모리</th><td>8GB</td><td>16GB 이상</td></tr><tr><th scope="row">저장 공간</th><td>앱 1GB + 영상 1시간마다 1.2GB</td><td>SSD 50GB 이상</td></tr></tbody></table>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>BRAVECAT STUDIOS</span><a href="https://bravecat.studio/about/">스튜디오 소개</a><a href="https://github.com/bravecat-studio/bravedit-releases/blob/main/PRIVACY.md">개인정보 처리방침(초안)</a><a href="https://github.com/bravecat-studio/bravedit-releases/blob/main/EULA.md">사용 조건(초안)</a><a href="https://github.com/bravecat-studio/bravedit-releases/blob/main/THIRD_PARTY_NOTICES.md">오픈소스 고지</a><a href="https://github.com/bravecat-studio/bravedit-releases/issues/new/choose">문제 보고</a></div></footer>
+<script src="/demo.js" defer></script>
+</body>
+</html>

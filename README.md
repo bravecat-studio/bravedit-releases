@@ -1,6 +1,6 @@
 # BRAVEDIT
 
-[English](README.en.md)
+[English](README.en.md) · [홈페이지](https://bravedit.bravecat.studio)
 
 촬영본은 내 PC에, 반복 편집은 AI에게, 최종 연출은 나에게.
 
